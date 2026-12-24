@@ -1,0 +1,8 @@
+{
+  "versionCode": 15,
+  "versionName": "3.6.0",
+  "apkUrl": "https://github.com/shahidakhtar598/dd7x-updates/releases/download/v3.6.0/DD7X-v3.6.0.apk",
+  "forceUpdate": false,
+  "title": "New Update Available (V3.6.0)",
+  "changelog": "• In-App Auto Update system added\n• Smart Vocal Ducking Delay & 9 Naat Presets\n• Smoother audio playback & bug fixes"
+}
